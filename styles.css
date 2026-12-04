@@ -16,3 +16,31 @@ body.menu-open{overflow:hidden}
 @media(max-width:1150px){.tender-create-layout{grid-template-columns:minmax(0,1fr) 250px;gap:18px}.tender-form fieldset{padding:20px}.form-grid{grid-template-columns:1fr}.field-wide{grid-column:auto}.heading-actions .button{font-size:12px}.tender-preview-card{padding:18px}.preview-value strong{font-size:21px}.form-actions .button{font-size:12px}.reset-button{margin-right:0}}
 @media(max-width:900px){.tender-create-layout{grid-template-columns:minmax(0,1fr)}.tender-preview-panel{position:static}.form-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.field-wide{grid-column:1/-1}.creation-intro{padding:25px}.creation-icon{display:none}.page-heading{align-items:flex-start}.heading-actions{max-width:180px}.heading-actions .button{min-height:38px;font-size:12px}.tender-preview-card{padding:24px}.preview-metadata{flex-direction:row;flex-wrap:wrap}.tender-form fieldset{padding:24px}}
 @media(max-width:650px){.page-heading{flex-wrap:wrap}.heading-actions{max-width:none;justify-content:flex-start;width:100%;margin-top:5px;gap:8px}.page-heading .heading-actions .button{font-size:13px;padding:10px 13px;min-height:42px}.creation-intro{padding:24px 21px;margin-top:4px}.creation-intro h2{font-size:22px;line-height:1.5}.creation-intro p{font-size:14px}.creation-label{font-size:10px}.tender-form fieldset{padding:21px 17px}.form-grid{grid-template-columns:minmax(0,1fr);gap:19px}.field-wide{grid-column:auto}.tender-form legend{font-size:18px}.fieldset-description{font-size:13px}.tender-field>span{font-size:14px}.tender-field input,.tender-field select,.tender-field textarea{font-size:16px}.form-actions{gap:9px;justify-content:stretch}.form-actions .button{font-size:13px;min-height:46px}.form-actions .gold-button{width:100%;font-size:14px}.form-actions>.reset-button,.form-actions>.outline-button{flex:1}.tender-preview-panel{padding-top:5px}.preview-metadata{flex-direction:column}.tender-preview-card h3{font-size:18px}.preview-category,.preview-local{font-size:12px}.preview-agency,.preview-metadata,.preview-value small{font-size:14px}.preview-value strong{font-size:27px}.creation-note p,.preview-heading p{font-size:13px}}
+
+#tender-items .tender-item {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  margin: 0 0 12px;
+  padding: 12px;
+}
+.tender-item legend {
+  float: none;
+  width: auto;
+  padding: 0 4px;
+}
+.tender-item > button { margin-top: 12px; }
+.tender-item-summary { margin-top: 16px; }
+.tender-item-summary article {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  margin-top: 10px;
+  padding: 12px;
+  overflow-wrap: anywhere;
+}
+.tender-item-summary h4 { margin: 0 0 6px; }
+.tender-metadata.detail-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 140px), 1fr));
+  overflow-wrap: anywhere;
+}
+.tender-metadata dt { color: var(--muted); font-size: 11px; }
+.tender-metadata dd { margin: 4px 0 0; }

@@ -4,7 +4,7 @@ Frontend navegável para centralizar licitações por segmento, inspirado na an�
 
 ## Executar
 
-Requer Node.js 18 ou superior. Não há dependências para instalar.
+Requer Node.js 18 ou superior para executar o protótipo.
 
 ```powershell
 npm run dev
@@ -16,6 +16,14 @@ Também é possível abrir `index.html` diretamente; use o servidor para comport
 
 ```powershell
 npm run check
+```
+
+Para rodar o teste de navegador, use Node.js 22, a mesma versão do GitHub Actions.
+
+```powershell
+npm ci
+npx playwright install chromium
+npm test
 ```
 
 ## Escopo
@@ -41,7 +49,7 @@ Consulte [ANALISE-REFERENCIAS.md](ANALISE-REFERENCIAS.md) para fontes, decisões
 
 Repositório: https://github.com/Shadowsleep/licitacoes
 
-O workflow `.github/workflows/pages.yml` valida o JavaScript e empacota somente `index.html`, `styles.css`, `app.js` e `.nojekyll`. Documentação, testes e servidor local não entram no site publicado. Não é necessário instalar dependências ou executar o servidor Node na hospedagem.
+O workflow `.github/workflows/pages.yml` valida o JavaScript e executa o Playwright com Chromium antes de empacotar `index.html`, `styles.css`, `app.js` e `.nojekyll`. O GitHub Pages serve esses arquivos estáticos.
 
 Cada push na branch `main` valida, prepara o artefato e publica o frontend. Configure **Settings → Pages → Source: GitHub Actions**. Também é possível iniciar a publicação em **Actions → Validar e publicar no GitHub Pages → Run workflow**, na branch `main`.
 

@@ -23,9 +23,13 @@ jobs:
         with:
           node-version: '22'
       - name: Validar JavaScript
-        run: |
-          npm run check
-          node --check qa/cadastro.playwright.js
+        run: npm run check
+      - name: Instalar dependências de teste
+        run: npm ci
+      - name: Instalar Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Testar cadastro com Playwright
+        run: npm test
       - name: Preparar arquivos publicos
         run: |
           mkdir -p dist
